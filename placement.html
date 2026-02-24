@@ -7,29 +7,29 @@
 {% if placement %}
 
 <table class="table table-bordered table-striped">
-    <tr>
-        <th>Company</th>
-        <th>Role</th>
-        <th>Eligibility</th>
-        <th>Selection Status</th>
-        <th>Package</th>
-    </tr>
+<tr>
+<th>Company</th>
+<th>Role</th>
+<th>Eligibility</th>
+<th>Selection Status</th>
+<th>Package</th>
+</tr>
 
-    {% for row in placement %}
-    <tr>
-        <td>{{ row.company_name }}</td>
-        <td>{{ row.role_offered }}</td>
-        <td>{{ row.eligibility_status }}</td>
-        <td>{{ row.selection_status }}</td>
-        <td>{{ row.package }}</td>
-    </tr>
-    {% endfor %}
+{% for row in placement %}
+<tr>
+<td>{{ row.company_name }}</td>
+<td>{{ row.role_offered }}</td>
+<td>{{ row.eligibility_status }}</td>
+<td>{{ row.selection_status }}</td>
+<td>{{ row.package }}</td>
+</tr>
+{% endfor %}
 
 </table>
 
 {% else %}
 <div class="alert alert-warning">
-    No placement records found.
+No placement records found.
 </div>
 {% endif %}
 
